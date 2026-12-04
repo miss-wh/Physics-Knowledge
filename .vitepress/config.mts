@@ -78,6 +78,7 @@ export default defineConfig({
   lang: 'zh-CN',
   title: '物理知识点笔记',
   description: '初中与高中物理知识点整理，含核心概念、公式、典型应用与易错点',
+  base: process.env.BASE_PATH || '/',
   outDir: '.vitepress/dist',
   srcExclude: ['README.md', '.obsidian/**', 'node_modules/**', '.vitepress/**'],
   ignoreDeadLinks: true,
